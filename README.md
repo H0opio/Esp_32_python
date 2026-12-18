@@ -212,6 +212,4 @@ Plain text lines, 115200 baud, `\n` terminated.
 - The display font supports only basic Latin characters.
 - Media progress depends on what the browser reports to Windows and may update irregularly.
 
-## License
 
-Add the license of your choice (for example MIT) here.
